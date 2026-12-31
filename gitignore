@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.DS_Store
+.vercel
+
+# Aset game milik pribadi: jangan di-commit
+*.img
+*.dff
+*.txd
+*.ide
+*.ipl
