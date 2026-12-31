@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "game": "GTA San Andreas",
+  "platforms": [
+    "SA-MP",
+    "open.mp"
+  ],
+  "note": "Starter metadata only. Verify every model ID and asset against a trusted GTA SA object catalogue before production use.",
+  "categories": [
+    {
+      "id": "architecture",
+      "label": "Architecture",
+      "examples": []
+    },
+    {
+      "id": "furniture",
+      "label": "Furniture",
+      "examples": []
+    },
+    {
+      "id": "doors_windows",
+      "label": "Doors & Windows",
+      "examples": []
+    },
+    {
+      "id": "props",
+      "label": "Props",
+      "examples": []
+    }
+  ]
+}
